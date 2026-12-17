@@ -1,13 +1,8 @@
 config:
-  credentials:
-  - id: https://github.com/ARGOeu/argo-messaging.git
-    password_var: GIT_PASSWORD
-    username_var: GIT_USER
+  credentials: []
   project_repos:
     github.com/ARGOeu/argo-messaging:
       branch: master
-      credential_tmp: true
-      credentials_id: https://github.com/ARGOeu/argo-messaging.git
       repo: https://github.com/ARGOeu/argo-messaging.git
     github.com/EOSC-synergy/sqaaas-tooling:
       branch: fix/updatego
@@ -20,72 +15,72 @@ sqa_criteria:
     repos:
       github.com/ARGOeu/argo-messaging git:
         commands:
-        - /usr/bin/env sh .sqa/script.salmon_vigilant_iguana.sh
-        container: qc.acc_thunder_bright_crane
+        - /usr/bin/env sh .sqa/script.mauve_plucky_kangaroo.sh
+        container: qc.acc_gold_resilient_orca
   QC.Doc:
     repos:
       github.com/ARGOeu/argo-messaging find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.flint_bold_ibis.sh
-        container: qc.doc_dusk_cheerful_viper
+        - /usr/bin/env sh .sqa/script.ceru_kind_griffin.sh
+        container: qc.doc_periwinkle_innocent_dingo
       github.com/ARGOeu/argo-messaging git:
         commands:
-        - /usr/bin/env sh .sqa/script.banana_optimistic_orca.sh
-        container: qc.doc_turmeric_logical_sparrow
+        - /usr/bin/env sh .sqa/script.fern_zealous_squirrel.sh
+        container: qc.doc_chili_proud_fox
       github.com/ARGOeu/argo-messaging markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.fern_whimsical_newt.sh
-        container: qc.doc_horizon_determined_ostrich
+        - /usr/bin/env sh .sqa/script.ultramarine_meticulous_piranha.sh
+        container: qc.doc_zinnia_cheerful_raccoon
   QC.Lic:
     repos:
       github.com/ARGOeu/argo-messaging licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.amaranth_attentive_reindeer.sh
-        container: qc.lic_butter_vibrant_eel
+        - /usr/bin/env sh .sqa/script.prussian_hardworking_panda.sh
+        container: qc.lic_pearl_trustworthy_falcon
   QC.Met:
     repos:
       github.com/ARGOeu/argo-messaging cff-converter-python:
         commands:
-        - /usr/bin/env sh .sqa/script.flamingo_proud_kookaburra.sh
-        container: qc.met_clementine_innocent_mandrill
+        - /usr/bin/env sh .sqa/script.orchid_apathetic_ferret.sh
+        container: qc.met_wine_reliable_albatross
       github.com/ARGOeu/argo-messaging validate_codemeta:
         commands:
-        - /usr/bin/env sh .sqa/script.ice_outgoing_turkey.sh
-        container: qc.met_pineapple_amiable_giraffe
+        - /usr/bin/env sh .sqa/script.taupe_jubilant_tapir.sh
+        container: qc.met_yellow_courageous_squid
   QC.Sec:
     repos:
       github.com/ARGOeu/argo-messaging bandit:
         commands:
-        - /usr/bin/env sh .sqa/script.yellow_protective_crane.sh
-        container: qc.sec_brown_flexible_ostrich
+        - /usr/bin/env sh .sqa/script.indigo_passionate_bat.sh
+        container: qc.sec_ash_peaceful_bullfrog
       github.com/ARGOeu/argo-messaging gosec:
         commands:
-        - /usr/bin/env sh .sqa/script.jet_decisive_lionfish.sh
-        container: qc.sec_dahlia_ardent_hippopotamus
+        - /usr/bin/env sh .sqa/script.walnut_passionate_sloth.sh
+        container: qc.sec_celadon_independent_peacock
   QC.Sty:
     repos:
       github.com/ARGOeu/argo-messaging flake8:
         commands:
-        - /usr/bin/env sh .sqa/script.puce_happy_porcupine.sh
-        container: qc.sty_porcelain_careful_orangutan
+        - /usr/bin/env sh .sqa/script.glacier_sarcastic_python.sh
+        container: qc.sty_isabelline_nervous_starfish
       github.com/ARGOeu/argo-messaging jsonlint:
         commands:
-        - /usr/bin/env sh .sqa/script.seafoam_daring_wildcat.sh
-        container: qc.sty_rose_rustic_sphinx
+        - /usr/bin/env sh .sqa/script.seafoam_outgoing_pelican.sh
+        container: qc.sty_ginger_rustic_newt
       github.com/ARGOeu/argo-messaging staticcheck:
         commands:
-        - /usr/bin/env sh .sqa/script.butter_brilliant_piranha.sh
-        container: qc.sty_papaya_cranky_uakari
+        - /usr/bin/env sh .sqa/script.grege_independent_chinchilla.sh
+        container: qc.sty_heather_rustic_squid
   QC.Uni:
     repos:
       github.com/ARGOeu/argo-messaging pytest:
         commands:
-        - /usr/bin/env sh .sqa/script.gunmetal_agile_kiwi.sh
-        container: qc.uni_cerulean_proactive_ostrich
+        - /usr/bin/env sh .sqa/script.cosmos_nervous_ocelot.sh
+        container: qc.uni_slate_tactful_dugong
   QC.Ver:
     repos:
       github.com/ARGOeu/argo-messaging get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.amethyst_dreamy_hawk.sh
-        container: qc.ver_viridian_balanced_roadrunner
+        - /usr/bin/env sh .sqa/script.magenta_passionate_crow.sh
+        container: qc.ver_rust_bright_hornbill
 timeout: 5400
